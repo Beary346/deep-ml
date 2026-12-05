@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**41** solved · 25 problems · 1 labs · 14 math · 1 intuition
+**42** solved · 25 problems · 1 labs · 14 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -68,6 +68,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [A reward now or later](https://www.deep-ml.com/intuition/reward-now-or-later) | easy | 2026-12-05 | [solution](intuition/reward-now-or-later-a-reward-now-or-later) |
+| [Average on the go](https://www.deep-ml.com/intuition/running-average) | easy | 2026-12-05 | [solution](intuition/running-average-average-on-the-go) |
 
 ---
 
