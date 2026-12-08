@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:01:29.881Z",
+  "generated_at": "2026-12-08T02:01:31.516Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -518,6 +518,17 @@
       "last_pushed_at": "2026-12-05T22:01:28.678Z",
       "language": "python",
       "lines": 8
+    },
+    "math:54": {
+      "kind": "math",
+      "id": "54",
+      "title": "Discounted Return and the Geometric Series",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/54",
+      "path": "math/0054-discounted-return-and-the-geometric-series",
+      "first_solved_at": "2026-12-08T02:01:30.572Z",
+      "last_pushed_at": "2026-12-08T02:01:30.572Z"
     }
   }
 }
