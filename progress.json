@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:01:31.516Z",
+  "generated_at": "2026-12-13T04:03:32.338Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -529,6 +529,19 @@
       "path": "math/0054-discounted-return-and-the-geometric-series",
       "first_solved_at": "2026-12-08T02:01:30.572Z",
       "last_pushed_at": "2026-12-08T02:01:30.572Z"
+    },
+    "problem:187": {
+      "kind": "problem",
+      "id": "187",
+      "title": "Build a Simple ETL Pipeline (MLOps)",
+      "difficulty": "medium",
+      "category": "MLOps",
+      "url": "https://www.deep-ml.com/problems/187",
+      "path": "problems/0187-build-a-simple-etl-pipeline-mlops",
+      "first_solved_at": "2026-12-13T04:03:31.117Z",
+      "last_pushed_at": "2026-12-13T04:03:31.117Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
