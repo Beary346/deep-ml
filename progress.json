@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:35:24.114Z",
+  "generated_at": "2026-12-16T01:52:40.807Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -644,6 +644,19 @@
       "path": "problems/1274-tensor-puzzle-cumulative-sum-via-triangular-matmul",
       "first_solved_at": "2026-12-16T00:35:22.744Z",
       "last_pushed_at": "2026-12-16T00:35:22.744Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:1279": {
+      "kind": "problem",
+      "id": "1279",
+      "title": "Tensor Puzzle: Compress — Keep True Positions",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1279",
+      "path": "problems/1279-tensor-puzzle-compress-keep-true-positions",
+      "first_solved_at": "2026-12-16T01:52:39.635Z",
+      "last_pushed_at": "2026-12-16T01:52:39.635Z",
       "language": "python",
       "lines": 10
     }
