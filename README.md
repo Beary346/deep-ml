@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**53** solved · 35 problems · 1 labs · 15 math · 2 intuition
+**54** solved · 36 problems · 1 labs · 15 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Quotient Rule for Derivatives](https://www.deep-ml.com/problems/312) | medium | 2026-10-29 | [solution](problems/0312-quotient-rule-for-derivatives) |
 | [Tensor Puzzle: Compress — Keep True Positions](https://www.deep-ml.com/problems/1279) | medium | 2026-12-16 | [solution](problems/1279-tensor-puzzle-compress-keep-true-positions) |
 | [Tensor Puzzle: Cumulative Sum via Triangular Matmul](https://www.deep-ml.com/problems/1274) | medium | 2026-12-16 | [solution](problems/1274-tensor-puzzle-cumulative-sum-via-triangular-matmul) |
+| [Tensor Puzzle: Sequence Mask by Lengths](https://www.deep-ml.com/problems/1281) | medium | 2026-12-17 | [solution](problems/1281-tensor-puzzle-sequence-mask-by-lengths) |
 
 ## Labs
 
