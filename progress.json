@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:59:03.504Z",
+  "generated_at": "2026-12-20T17:20:16.409Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -685,6 +685,19 @@
       "last_pushed_at": "2026-12-19T18:59:02.697Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:1283": {
+      "kind": "problem",
+      "id": "1283",
+      "title": "Tensor Puzzle: Scatter-Add into Bins",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1283",
+      "path": "problems/1283-tensor-puzzle-scatter-add-into-bins",
+      "first_solved_at": "2026-12-20T17:20:15.677Z",
+      "last_pushed_at": "2026-12-20T17:20:15.677Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
