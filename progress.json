@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:17:59.103Z",
+  "generated_at": "2026-12-23T00:21:21.557Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -578,9 +578,9 @@
       "url": "https://www.deep-ml.com/problems/1270",
       "path": "problems/1270-tensor-puzzle-outer-product-via-broadcasting",
       "first_solved_at": "2026-12-15T22:52:05.686Z",
-      "last_pushed_at": "2026-12-15T22:52:05.686Z",
+      "last_pushed_at": "2026-12-23T00:21:21.649Z",
       "language": "python",
-      "lines": 6
+      "lines": 7
     },
     "problem:1271": {
       "kind": "problem",
