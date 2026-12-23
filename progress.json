@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:36:38.080Z",
+  "generated_at": "2026-12-23T00:43:07.252Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -630,9 +630,9 @@
       "url": "https://www.deep-ml.com/problems/1275",
       "path": "problems/1275-tensor-puzzle-first-order-difference",
       "first_solved_at": "2026-12-15T23:24:49.294Z",
-      "last_pushed_at": "2026-12-15T23:24:49.294Z",
+      "last_pushed_at": "2026-12-23T00:43:06.686Z",
       "language": "python",
-      "lines": 9
+      "lines": 11
     },
     "problem:1274": {
       "kind": "problem",
