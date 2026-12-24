@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:51:53.001Z",
+  "generated_at": "2026-12-24T18:30:19.257Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -682,9 +682,9 @@
       "url": "https://www.deep-ml.com/problems/1282",
       "path": "problems/1282-tensor-puzzle-bincount-by-scatter-add",
       "first_solved_at": "2026-12-19T18:59:02.697Z",
-      "last_pushed_at": "2026-12-19T18:59:02.697Z",
+      "last_pushed_at": "2026-12-24T18:30:18.537Z",
       "language": "python",
-      "lines": 9
+      "lines": 8
     },
     "problem:1283": {
       "kind": "problem",
